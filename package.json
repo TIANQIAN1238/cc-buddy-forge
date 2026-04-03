@@ -1,0 +1,48 @@
+{
+  "name": "cc-buddy-forge",
+  "version": "1.0.12",
+  "type": "module",
+  "homepage": "https://github.com/Snychng/cc-buddy-forge",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Snychng/cc-buddy-forge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Snychng/cc-buddy-forge/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "ccbf": "bin/ccbf.js"
+  },
+  "scripts": {
+    "start": "bun run src/index.tsx",
+    "search": "bun run src/index.tsx search",
+    "preview": "bun run src/index.tsx preview",
+    "build:release": "bun run scripts/build-release.ts",
+    "release:prepare": "bun run build:release",
+    "postinstall": "node ./scripts/postinstall.js"
+  },
+  "files": [
+    "bin",
+    "scripts",
+    "README.md",
+    "README.en.md"
+  ],
+  "dependencies": {
+    "ink": "^5.2.0",
+    "react": "^18.3.1",
+    "commander": "^13.1.0",
+    "chalk": "^5.4.1",
+    "react-devtools-core": "^4.28.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "bun-types": "^1.3.11",
+    "typescript": "^5.7.3"
+  }
+}
